@@ -1,111 +1,29 @@
-*{margin: 0 auto; padding: 0;}
-
-header{height: 110px;
-       width: 1200px;
-       border: solid black;
-       margin-top: 30px;
+*{
+    padding: 0;
+    margin: 0 auto;
+    font-family:'Times New Roman', Times, serif;
 }
 
-.logo{height: 30px;
-      width: 1200px;
-      text-align: center;
+header{
+    width: 500px;
+    height: 70px;
+    border: solid black;
+    background-color:rgba(228, 212, 212, 0.363);
+    text-align: center;
+    padding: 15px;
+    margin-top: 50px;
 }
 
-main{height: 400px;
-     width: 1200px;
-     border: solid blue;
-     background-color: antiquewhite;
+body{
+    background-image:url(img/baixa\ \(6\).jpg
+    );
+    background-size: 1920px 1000px; 
 }
 
-h2{
-      text-align: center;
-      color: blue;
-      margin-top: 150px;
-}
-
-section{
-      height: 400px;
-      width: 1200px;
-      border: solid orange;
-}
-
-.caja{
-      height: 150px;
-      width: 300px;
-      float: left;
-      margin: 25px;
-      margin-left: 45px;
-      margin-right:45px;
-      border: solid black;
-}
-
-li{
-      display: inline;
-      margin-left: 20px;
-      margin-right: 20px;
-}
-
-ul{
-      text-align: center;
-      margin-top: 35px;
-}
-
-footer{
-      height: 60px;
-      width: 1200px;
-      border: solid black;
-      margin-bottom: 30px;
-}
-
-p{
-      color: blue;
-}
-
-.cajarosa2{
-      background-color: pink;
-      width: 300px;
-      height: 300px;
-      overflow: scroll;
-      float:left;
-      margin: 50px;
-      margin-left: 175px;
-}
-
-.cajarosa1{
-      background-color: pink;
-      width: 300px;
-      height: 300px;
-      float:left;
-      margin: 50px;
-      margin-left: 175px;
-
-}
-.footp{
-      color: black;
-      overflow: scroll;
-      width: 500px;
-      height: 40px;
-      border: solid orange;
-}
-
-.cajarosa1:hover{
-      background-color: red;
-
-}
-
-.cajarosa2:hover{
-      background-color: red;
-
-}
-
-a:link{
-      color: green;
-}
-
-a:active{
-      color: yellow;
-}
-
-a:visited{
-      color: red;
+main{
+    width: 800px;
+    height: 500px;
+    border: solid black;
+    background-color:rgba(228, 212, 212, 0.363);
+    margin-top: 50px;  
 }
