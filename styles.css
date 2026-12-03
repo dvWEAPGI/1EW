@@ -2,6 +2,7 @@
     padding: 0;
     margin: 0 auto;
     font-family:'Times New Roman', Times, serif;
+    text-align: center;
 }
 
 header{
@@ -25,5 +26,22 @@ main{
     height: 500px;
     border: solid black;
     background-color:rgba(228, 212, 212, 0.363);
-    margin-top: 50px;  
+    margin-top: 50px;
+    padding: 20px;
+}
+
+a:active{
+    color: greenyellow;
+}
+
+a:visited{
+    color: rgb(15, 208, 241); 
+}
+
+a:link{
+    color: rgb(15, 208, 241);
+}
+
+h2{
+    margin: 20px;
 }
